@@ -12,9 +12,11 @@ Hosted on GitHub Pages with the custom domain `kogent.ai` (see `CNAME`). Plain s
 
 ## The booking link
 
-"Book a demo" has one home: the `href` of `<a id="booking-link">` in the demo section of `index.html`. Today it is a `mailto:` to pratul@kogent.ai with a prefilled subject and body, and the address is shown beside it as text a visitor can copy.
+"Book a demo" goes to `kogent.ai/demo/` (`demo/index.html`), which forwards at once to the booking page: Microsoft Bookings, in the company's Microsoft 365 account. The booking URL lives only in that file, so a visitor sees a kogent.ai address on every button. The header and hero buttons point at the demo section; a small script at the end of `index.html` sends them straight to `/demo/`, and with JavaScript off they scroll to the section. Beside the button, the page offers hello@kogent.ai.
 
-To move to a scheduling page, replace that one `href` with the Cal.com or Calendly URL. The header and hero buttons point at the demo section; a small script at the end of the page sends them straight to the booking URL once it is a web address. Do not add a third-party form or a tracking script.
+Contacts on the site are role addresses only: hello@ (demos), support@ (support and account deletion), privacy@ (the privacy policy) and security@ (security reports, also in `/.well-known/security.txt`). Never put a personal mailbox on the site.
+
+Do not add a third-party form or another tracking script. The site loads Google Fonts, Cloudflare Web Analytics (no cookies) and, on click, Microsoft Bookings; all three are named in the privacy policy.
 
 ## Copy rules
 

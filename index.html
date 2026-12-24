@@ -534,13 +534,12 @@
       </div>
       <div class="book">
         <!--
-          BOOKING LINK: this href is the one place it lives.
-          To move to a scheduling page, replace the mailto: below with the Cal.com or
-          Calendly URL (for example https://cal.com/kogent/demo). The "Book a demo"
-          buttons in the header and the hero point at this section; once this href is
-          a web address, the script at the end of the page sends them straight to it.
+          BOOKING LINK: this button points at /demo/, which forwards to the booking
+          page (Microsoft Bookings today). Change the booking page in demo/index.html,
+          not here. The "Book a demo" buttons in the header and the hero point at this
+          section; the script at the end of the page sends them straight to /demo/.
         -->
-        <a class="btn" id="booking-link" href="https://bookings.cloud.microsoft/book/Kogentdemo@NETORGFT11076480.onmicrosoft.com/s/Pl3Xvf8pmEm_tVr_XqDykA2">Book a demo</a>
+        <a class="btn" id="booking-link" href="/demo/">Book a demo</a>
         <p class="or">Or write to us at <a class="address" href="mailto:hello@kogent.ai">hello@kogent.ai</a></p>
       </div>
     </div>
@@ -566,11 +565,11 @@
 </footer>
 
 <script>
-  // Optional: when the booking link is a scheduling page (not mailto:), the other
+  // Optional: when the booking link is a page (not mailto: or #), the other
   // "Book a demo" buttons go straight to it. Without this script they scroll to the demo section.
   (function () {
     var link = document.getElementById("booking-link");
-    if (!link || !/^https?:/i.test(link.getAttribute("href") || "")) return;
+    if (!link || /^(mailto:|#)/i.test(link.getAttribute("href") || "#")) return;
     var others = document.querySelectorAll("[data-book]");
     for (var i = 0; i < others.length; i++) others[i].setAttribute("href", link.href);
   })();
