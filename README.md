@@ -8,7 +8,9 @@ Hosted on GitHub Pages with the custom domain `kogent.ai` (see `CNAME`). Plain s
 
 - `index.html` — the landing page: headline, the 30-second film, what waiting costs, one example change, what changes, the alternatives, and "Book a demo". All its styles are inline. It works with JavaScript off.
 - `privacy/`, `support/`, `account-deletion/` — legal and support pages, styled by `legal.css`. Their text is legal text; change it only with the owner.
-- `media/kogent-overview.mp4` and `media/poster.jpg` — the overview film (1920×1080, 29 s, H.264, about 4.6 MB) and its poster, which is also the link-preview picture (`og:image`).
+- `media/kogent-overview.mp4` and `media/poster.jpg` — the overview film (1920×1080, 29 s, H.264, about 4.6 MB) and its poster, which is also the link-preview picture (`og:image`). The poster is the frame at 15.6 s. `media/kogent-overview.en.vtt` holds the film's captions; the same words are in the "Read the film's words" panel. Re-time both if the film is re-cut.
+- `404.html`, `robots.txt`, `sitemap.xml`, `.well-known/security.txt` — the error page, crawler rules, page list and security contact. Add a new page to `sitemap.xml`.
+- `demo/` and `trust/` — forwarding pages: `/demo/` to the booking page, the old `/trust/` to the home page's `#trust` section.
 
 ## The booking link
 
