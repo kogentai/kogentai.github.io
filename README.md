@@ -40,3 +40,9 @@ re-add a Trust Center page to this repo.** Send people to the app docs instead.
 A separate marketing-side statement of posture still exists in the monorepo at
 `apps/website/src/app/trust/page.jsx` (the majordomo.md site); it is unaffected
 by this and remains marketing copy.
+
+The home page does carry a four-line summary, "Where it runs, and how it is
+kept safe" (`#trust`), and `/trust/` redirects to it. Each line must hold
+against `trust-center.md` and `where-your-data-goes.md` in the monorepo:
+re-read it whenever those pages change. It points readers to ask for the
+Trust Center; it is not a copy of it.
