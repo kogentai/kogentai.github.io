@@ -20,10 +20,11 @@
 <link rel="icon" href="/favicon.ico">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400..600&family=Poppins:wght@500;600&family=Spline+Sans+Mono:wght@500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400..600&family=Poppins:wght@400;500;600&family=Spline+Sans+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
   /* Kogent identity: navy, cool grey paper, one blue, tungsten used once.
-     Newsreader carries the argument; Poppins is for the wordmark, navigation and buttons. */
+     Poppins sets the body text, navigation and buttons (as on the legal pages);
+     Newsreader is for headlines and the handoff line; Spline Sans Mono for labels. */
   :root {
     --navy: #0B101B;
     --navy-raised: #10192B;
@@ -48,6 +49,7 @@
 
   *, *::before, *::after { box-sizing: border-box; }
   h1, h2, h3, p, ol, dl, dd, figure { margin: 0; }
+  h1, h2, h3, dt, .handoffs { font-family: var(--serif); font-optical-sizing: auto; }
   ol { padding: 0; list-style: none; }
 
   html { scroll-behavior: smooth; scroll-padding-top: 5rem; -webkit-text-size-adjust: 100%; }
@@ -60,10 +62,9 @@
     margin: 0;
     background: var(--navy); /* behind the sticky header; the page itself is paper */
     color: var(--text);
-    font-family: var(--serif);
-    font-optical-sizing: auto;
-    font-size: 1.1875rem;
-    line-height: 1.5;
+    font-family: var(--sans);
+    font-size: 1.0625rem;
+    line-height: 1.65;
     -webkit-font-smoothing: antialiased;
   }
   p { text-wrap: pretty; }
@@ -147,8 +148,8 @@
   .lede {
     margin-top: clamp(1.5rem, 3vw, 2.1rem);
     max-width: 39rem;
-    font-size: clamp(1.2rem, 1.75vw, 1.4rem);
-    line-height: 1.45;
+    font-size: clamp(1.075rem, 1.45vw, 1.25rem);
+    line-height: 1.55;
     color: var(--on-navy-soft);
   }
   .actions {
@@ -173,9 +174,9 @@
   }
   .film figcaption {
     margin-top: 0.9rem;
-    font-size: 1rem; color: var(--text);
+    font-size: 0.95rem; color: var(--text);
   }
-  .transcript { margin-top: 0.6rem; font-size: 1rem; color: var(--text); }
+  .transcript { margin-top: 0.6rem; font-size: 0.95rem; color: var(--text); }
   .transcript summary {
     cursor: pointer; width: fit-content; padding-block: 0.6rem;
     font-family: var(--sans); font-weight: 500; font-size: 0.92rem; color: var(--ink);
@@ -287,7 +288,7 @@
   }
   .others > div { border-top: 2px solid var(--ink); padding-top: 0.9rem; }
   .others h3 { font-size: 1.2rem; line-height: 1.25; margin-bottom: 0.4rem; }
-  .others p { font-size: 1.0625rem; }
+  .others p { font-size: 1rem; }
 
   /* ---------- book a demo ---------- */
   .demo {
@@ -300,7 +301,7 @@
   .demo .sub { margin-top: 1.25rem; color: var(--on-navy-soft); max-width: 33rem; }
   .book { display: grid; justify-items: start; gap: 0.9rem; }
   .book .btn { font-size: 1.0625rem; padding: 1rem 2rem; }
-  .book .or { font-size: 1.0625rem; color: var(--on-navy-soft); }
+  .book .or { font-size: 1rem; color: var(--on-navy-soft); }
   .book .address {
     display: inline-block; color: var(--on-navy);
     text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.25em;
@@ -336,7 +337,7 @@
     .setup { max-width: 38rem; }
   }
   @media (max-width: 40rem) {
-    body { font-size: 1.125rem; }
+    body { font-size: 1rem; }
     .nav { display: none; }
     h1 span:first-child { text-wrap: wrap; }
     .handoffs i { display: block; flex-basis: 100%; height: 0; }
