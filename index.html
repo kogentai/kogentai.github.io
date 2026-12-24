@@ -175,6 +175,13 @@
     margin-top: 0.9rem;
     font-size: 1rem; color: var(--text);
   }
+  .transcript { margin-top: 0.6rem; font-size: 1rem; color: var(--text); }
+  .transcript summary {
+    cursor: pointer; width: fit-content; padding-block: 0.6rem;
+    font-family: var(--sans); font-weight: 500; font-size: 0.92rem; color: var(--ink);
+    text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.3em;
+  }
+  .transcript p { max-width: 42rem; margin-top: 0.6rem; }
 
   /* ---------- sections on paper ---------- */
   .section { padding-block: clamp(3.75rem, 8vw, 6.5rem); }
@@ -378,12 +385,19 @@
   <section class="film" id="film" aria-label="Kogent in 30 seconds">
     <div class="wrap">
       <figure>
-        <video controls preload="none" playsinline poster="/media/poster.jpg" width="1920" height="1080">
+        <video controls preload="none" playsinline poster="/media/poster.jpg" width="1920" height="1080" aria-label="Kogent in 30 seconds">
           <source src="/media/kogent-overview.mp4" type="video/mp4">
+          <track kind="captions" src="/media/kogent-overview.en.vtt" srclang="en" label="English" default>
           <a href="/media/kogent-overview.mp4">Download the 30-second film (MP4, 4.6 MB)</a>
         </video>
-        <figcaption>Kogent in 30 seconds, on real screens from the product. Narrated, so turn the sound on.</figcaption>
+        <figcaption>Kogent in 30 seconds, on real screens from the product. Narrated, with captions.</figcaption>
       </figure>
+      <details class="transcript">
+        <summary>Read the film's words</summary>
+        <p>Every change to your business software waits for engineering. AI made the coding faster. Everything around the code still waits.</p>
+        <p>With Kogent, your domain experts deliver the change. They write it in plain words. AI agents build and test it. And your engineers set the rules.</p>
+        <p>Kogent. Book a demo at kogent.ai.</p>
+      </details>
     </div>
   </section>
 
