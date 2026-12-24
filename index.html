@@ -295,9 +295,11 @@
   .book .btn { font-size: 1.0625rem; padding: 1rem 2rem; }
   .book .or { font-size: 1.0625rem; color: var(--on-navy-soft); }
   .book .address {
-    display: block; color: var(--on-navy);
-    -webkit-user-select: all; user-select: all;
+    display: inline-block; color: var(--on-navy);
+    text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.25em;
+    text-decoration-color: rgba(238, 241, 247, 0.45);
   }
+  .book .address:hover { text-decoration-color: var(--blue-lt); }
 
   /* ---------- footer ---------- */
   .site-footer {
@@ -499,7 +501,7 @@
           a web address, the script at the end of the page sends them straight to it.
         -->
         <a class="btn" id="booking-link" href="https://bookings.cloud.microsoft/book/Kogentdemo@NETORGFT11076480.onmicrosoft.com/s/Pl3Xvf8pmEm_tVr_XqDykA2">Book a demo</a>
-        <p class="or">Or write to us at <span class="address">pratul@kogent.ai</span></p>
+        <p class="or">Or write to us at <a class="address" href="mailto:hello@kogent.ai">hello@kogent.ai</a></p>
       </div>
     </div>
   </section>
