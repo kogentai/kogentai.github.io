@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
 <title>Support · Kogent</title>
-<meta name="description" content="Get help with the Kogent mobile app.">
+<meta name="description" content="Get help with the Kogent desktop app and the Kogent service we host for you.">
 <meta property="og:title" content="Support · Kogent">
-<meta property="og:description" content="Get help with the Kogent mobile app.">
+<meta property="og:description" content="Get help with the Kogent desktop app and the Kogent service we host for you.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://kogent.ai/support/">
 <link rel="icon" href="/favicon.ico">
@@ -34,50 +34,79 @@
     <h1>Support</h1>
 
     <p class="lede">
-      Something not working in the Kogent mobile app? Email
-      <a href="mailto:support@kogent.ai">support@kogent.ai</a> and describe what
-      happened. We read every message and reply directly.
+      Something not working in Kogent? Email
+      <a href="mailto:support@kogent.ai">support@kogent.ai</a> and tell us what
+      happened. A person on our support team reads every message.
+    </p>
+    <p>
+      This page covers the Kogent desktop app and the Kogent service we host for
+      you. If your company runs its own Kogent server, we cannot see it, so we know
+      only what you tell us. Ask whoever runs that server to write to us too.
     </p>
 
     <h2>Worth checking first</h2>
-    <p>These account for most of what people write in about.</p>
     <ul>
       <li>
-        <strong>The sign-in code never arrives.</strong> Check your spam folder — the
-        code is emailed and arrives within a minute or so. Codes are single-use and
-        expire, so if you request several, use the newest one. If you have pointed the
-        app at your own server rather than the default, confirm that server has email
-        delivery configured; without it, codes are never sent.
+        <strong>The sign-in code never arrives.</strong> Look in your spam folder.
+        Each code works once and expires, so use the newest one. If you sign in to
+        your company's own server, that server must be set up to send email.
       </li>
       <li>
-        <strong>Sign-in fails against a custom server.</strong> Confirm the server
-        address on the sign-in screen is exactly right and reachable from your device.
-        Leaving it blank restores the default hosted server.
+        <strong>Kogent cannot reach the server.</strong> Check your internet
+        connection. Then open <strong>App settings &rsaquo; Connection</strong> and
+        check the <strong>Server</strong> address. <strong>Reset to default</strong>
+        puts back the address of the service we host,
+        <code>https://api.app.kogent.ai</code>.
       </li>
       <li>
-        <strong>No notifications.</strong> They have to be enabled in two places:
-        for Kogent in your device Settings, and in the app under
-        <strong>Me &rarr; Notifications</strong>. Push is delivered to the device you
-        were most recently signed in on.
+        <strong>Kogent says it is invite-only.</strong> No workspace has invited
+        this email yet. Ask a workspace owner to invite it, then sign in with it.
       </li>
       <li>
-        <strong>Content looks stale.</strong> Pull to refresh. If it persists, check
-        the connection indicator in the app header — the app keeps working offline and
-        syncs when it can reach the server again.
+        <strong>Help inside the app.</strong> Select the round letter at the top of
+        the left side and choose <strong>Get help</strong>, or choose
+        <strong>Get help</strong> in <strong>&#8984;K</strong>. Note that
+        <strong>Send feedback</strong> goes to your own team, not to us.
       </li>
     </ul>
 
-    <h2>Deleting your account</h2>
+    <h2>Put this in your message</h2>
+    <ol>
+      <li>What you did, step by step.</li>
+      <li>What you expected, and what happened instead. Copy the exact words of
+        any message Kogent showed.</li>
+      <li>When it happened: the date, the time and your time zone.</li>
+      <li>Your app version. In the menu bar, open the menu named after the app and
+        choose <strong>About</strong>.</li>
+      <li>Your server address. Open <strong>App settings &rsaquo; Connection</strong>
+        and select the copy button in the <strong>Server</strong> row.</li>
+      <li>A screenshot, if it helps.</li>
+      <li>If the window went blank, froze or closed: the app's logs, from
+        <code>~/Library/Logs/com.kogent.desktop</code>. They hold warnings and
+        errors only, never your sign-in.</li>
+    </ol>
+    <p>Do not put passwords, keys or patient information in your message.</p>
+
+    <h2>Report a security problem</h2>
     <p>
-      You can delete your account and personal data from inside the app, or by writing
-      to us. See <a href="/account-deletion/">account deletion</a> for what that erases.
+      Email <a href="mailto:security@kogent.ai">security@kogent.ai</a>. Please do
+      not post it anywhere public.
     </p>
 
-    <h2>Still stuck</h2>
+    <h2>Deleting your account</h2>
     <p>
-      Email us and include your platform (iOS or Android), the app version from
-      <strong>Me</strong>, and what you were doing when it went wrong. That is usually
-      enough to reproduce it without a back-and-forth.
+      You can delete your account in the desktop app, or by writing to us. See
+      <a href="/account-deletion/">account deletion</a> for the steps and for what
+      deletion erases.
+    </p>
+
+    <h2>The phone app</h2>
+    <p>
+      Work on the Kogent phone app is paused. If you still use it: pull down to
+      refresh when a screen looks out of date, and turn notifications on in two
+      places, your device's Settings and <strong>Me &rarr; Notifications</strong>
+      in the app. When you write to us, say iOS or Android and give the app version
+      from <strong>Me</strong>.
     </p>
 
     <div class="contact">
